@@ -1,5 +1,3 @@
-# **Allgemeines:**
-
 Gold = übergreifende Währung für Charakter Upgrades
 
 XP = Währung innerhalb eines Spiels

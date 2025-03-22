@@ -1,5 +1,3 @@
-# **Steuerung und Gameplay**
-
 ## **Steuerung:**
 
 \- Automatisches Zielen und Schießen

@@ -1,5 +1,3 @@
-# **Items:**
-
 ## **Waffen:**
 
 \- Es gibt Nahkampf und Fernkampfwaffen

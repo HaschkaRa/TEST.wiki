@@ -1,5 +1,3 @@
-# **Shop System:**
-
 ## **Wie bekommt man neue Waffen?:**
 
 \- Nach jedem Bosskampf wählt man eine von drei zufälligen Waffen aus

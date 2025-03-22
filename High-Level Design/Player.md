@@ -1,5 +1,3 @@
-# **Player:**
-
 ## **Inventar:**
 
 \- Während der Wellen stehen stets alle Waffenslots zur Verfügung

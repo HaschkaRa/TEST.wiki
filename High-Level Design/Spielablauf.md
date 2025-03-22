@@ -1,5 +1,3 @@
-# **Spielablauf:**
-
 ## **Wellen:**
 
 \- Nach einer sich steigernden Anzahl an Wellen gibt es einen Bosskampf, dann gelangt man in den Shop um Ausrüstung und Upgrades zu kaufen
