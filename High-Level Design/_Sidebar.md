@@ -13,16 +13,16 @@
   <details>
     <summary>Unterkategorie 1</summary>
     
-      * [[Unterpunkt 1|Unterpunkt1]]
-      * [[Unterpunkt 2|Unterpunkt2]]
+      * [[Angriffstypen|Gegner#Angriffstypen]]
+      * [[Eigenschaften|Gegner#Eigenschaften]]
     
   </details>
   
   <details>
     <summary>Unterkategorie 2</summary>
     
-    * [[Unterpunkt A|UnterpunktA]]
-    * [[Unterpunkt B|UnterpunktB]]
+    * [[Angriffstypen|Gegner#Angriffstypen]]
+    * [[Eigenschaften|Gegner#Eigenschaften]]
     
   </details>
 
