@@ -162,4 +162,4 @@ blaaaaaaaaa
 <span style="text-decoration: underline; text-decoration-color: yellow;">- Spezialitems bleiben bis zum Ende der Welle liegen</span>
 
 
-## **Bewegung / Verhalten:23**
+## **Bewegung / Verhal**
