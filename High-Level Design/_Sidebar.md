@@ -1,4 +1,12 @@
-* [[Allgemeines|Allgemeines]]
+<details>
+  <summary>abs</summary>
+  
+    <details>
+  <summary>Allgemeines</summary>
+
+  * [[Allgemeines|Allgemeines]]
+
+</details>
 
 <details>
   <summary>Gegner</summary>
