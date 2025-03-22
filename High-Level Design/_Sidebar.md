@@ -1,101 +1,81 @@
 <details>
-  <summary>Allgemeines</summary>
+  <summary>High-Level Design</summary>
 
-  * [[Allgemeines|Allgemeines]]
+    <details>
+      <summary>Allgemeines</summary>
 
-</details>
+      * [[Allgemeines|Allgemeines]]
 
-<details>
-  <summary>Hauptkategorie</summary>
-  
-  * [[Allgemeines|Allgemeines]]
-  
-  <details>
-    <summary>Unterkategorie 1</summary>
-    
+    </details>
+
+    <details>
+    <summary>Gegner</summary>
+
     * [[Gegner|Gegner]]
-      * [[Bewegung / Verhalten|Gegner#Bewegung Verhalten]]
-      * [[Angriffstypen|Gegner#Angriffstypen]]
-    
-  </details>
-  
-  <details>
-    <summary>Unterkategorie 2</summary>
-    
-  * [[Gegner|Gegner]]
-    * [[Bewegung / Verhalten|Gegner#Bewegung Verhalten]]
-    * [[Angriffstypen|Gegner#Angriffstypen]]
-    
-  </details>
-
-</details>
-
-<details>
-  <summary>Gegner</summary>
-
-  * [[Gegner|Gegner]]
     * [[Bewegung / Verhalten|Gegner#Bewegung Verhalten]]
     * [[Angriffstypen|Gegner#Angriffstypen]]
     * [[Eigenschaften|Gegner#Eigenschaften]]
     * [[Belohnungen|Gegner#Belohnungen]]
 
-</details>
+    </details>
 
-<details>
-  <summary>Player</summary>
+    <details>
+    <summary>Player</summary>
 
-  * [[Player|Player]]
+    * [[Player|Player]]
     * [[Inventar|Player#Inventar]]
     * [[Level|Player#Level]]
     * [[Basiswerte|Player#Basiswerte]]
 
-</details>
+    </details>
 
-<details>
-  <summary>Shop System</summary>
+    <details>
+    <summary>Shop System</summary>
 
-  * [[Shop System|Shop System]]
+    * [[Shop System|Shop System]]
     * [[Wie bekommt man neue Waffen?|Shop System#Wie bekommt man neue Waffen]]
     * [[Wie verbessert man Stats und Waffen?|Shop System#Wie verbessert man Stats und Waffen]]
     * [[Zugriff|Shop System#Zugriff]]
     * [[Währung|Shop System#Währung]]
     * [[Kaufmöglichkeiten|Shop System#Kaufmöglichkeiten]]
 
-</details>
+    </details>
 
-<details>
-  <summary>Charaktere</summary>
+    <details>
+    <summary>Charaktere</summary>
 
-  * [[Charaktere|Charaktere]]
+    * [[Charaktere|Charaktere]]
 
-</details>
+    </details>
 
-<details>
-  <summary>Items</summary>
+    <details>
+    <summary>Items</summary>
 
-  * [[Items|Items]]
+    * [[Items|Items]]
     * [[Waffen|Items#Waffen]]
 
-</details>
+    </details>
 
-<details>
-  <summary>Spielablauf</summary>
+    <details>
+    <summary>Spielablauf</summary>
 
-  * [[Spielablauf|Spielablauf]]
+    * [[Spielablauf|Spielablauf]]
     * [[Wellen|Spielablauf#Wellen]]
     * [[Modi|Spielablauf#Modi]]
 
-</details>
+    </details>
 
-<details>
-  <summary>Steuerung und Gameplay</summary>
+    <details>
+    <summary>Steuerung und Gameplay</summary>
 
-  * [[Steuerung und Gameplay|Steuerung und Gameplay]]
+    * [[Steuerung und Gameplay|Steuerung und Gameplay]]
     * [[Steuerung|Steuerung und Gameplay#Steuerung]]
     * [[UI / UX|Steuerung und Gameplay#UI  UX]]
     * [[Schwierigkeitsanpassung|Steuerung und Gameplay#Schwierigkeitsanpassung]]
     * [[Sterben / Wiederbeleben|Steuerung und Gameplay#Sterben  Wiederbeleben]]
     * [[Multiplayer|Steuerung und Gameplay#Multiplayer]]
     * [[Maps|Steuerung und Gameplay#Maps]]
-    
+
+    </details>
+
 </details>
