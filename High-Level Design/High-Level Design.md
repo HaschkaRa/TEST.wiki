@@ -9,7 +9,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 *Kursiv = Optionale Features (abhängig von der verfügbaren Zeit)*
 
 \
-\
 # **Gegner**
 
 ## **Bewegung / Verhalten:**
@@ -20,7 +19,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Verschiedenes Movement je Gegnertyp.
 \
-\
+
 ## **Angriffstypen:**
 
 - Primär Nahkampf (Schlagen, Beißen, Rammen etc.)
@@ -33,7 +32,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Verschiedene Ranges (es gibt Gegner, die am Rand stehen, “Base“ um sich haben etc.)
 \
-\
 
 ## **Eigenschaften:**
 
@@ -45,7 +43,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
     🡪 Gibt es aktuell Wenige Gegner so erhöht sich die Spawnrate, gibt es viel verringert sie sich
 
-\
 \
 
 ## **Belohnungen:**
