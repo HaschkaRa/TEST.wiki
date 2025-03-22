@@ -1,7 +1,30 @@
 <details>
-  <summary>Gegfgfgner</summary>
+  <summary>Allgemeines</summary>
 
   * [[Allgemeines|Allgemeines]]
+
+</details>
+
+<details>
+  <summary>Hauptkategorie</summary>
+  
+  * [[Allgemeines|Allgemeines]]
+  
+  <details>
+    <summary>Unterkategorie 1</summary>
+    
+    * [[Unterpunkt 1|Unterpunkt1]]
+    * [[Unterpunkt 2|Unterpunkt2]]
+    
+  </details>
+  
+  <details>
+    <summary>Unterkategorie 2</summary>
+    
+    * [[Unterpunkt A|UnterpunktA]]
+    * [[Unterpunkt B|UnterpunktB]]
+    
+  </details>
 
 </details>
 
