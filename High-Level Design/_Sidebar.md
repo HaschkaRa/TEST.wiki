@@ -1,33 +1,72 @@
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let details = document.querySelectorAll("details");
-    
-    details.forEach(function(detail) {
-      detail.addEventListener("click", function(event) {
-        event.stopPropagation(); // Verhindert das Schließen
-      });
-    });
-  });
-</script>
+<details>
+  <summary>High-Level Design</summary>
+
+* [[Allgemeines|High-Level Design#Allgemeines]]
+* [[Gegner|High-Level Design#Gegner]]
+  * [[Bewegung / Verhalten|High-Level Design#Bewegung / Verhalten]]
+  * [[Angriffstypen|High-Level Design#Angriffstypen]]
+  * [[Eigenschaften|High-Level Design#Eigenschaften]]
+  * [[Belohnungen|High-Level Design#Belohnungen]]
+* [[Player|High-Level Design#Player]]
+  * [[Inventar|High-Level Design#Inventar]]
+  * [[Level|High-Level Design#Level]]
+  * [[Basiswerte|High-Level Design#Basiswerte]]
+* [[Shop System|High-Level Design#Shop System]]
+  * [[Wie bekommt man neue Waffen?|High-Level Design#Wie bekommt man neue Waffen]]
+  * [[Wie verbessert man Stats und Waffen?|High-Level Design#Wie verbessert man Stats und Waffen]]
+  * [[Zugriff|High-Level Design#Zugriff]]
+  * [[Währung|High-Level Design#Währung]]
+  * [[Kaufmöglichkeiten|High-Level Design#Kaufmöglichkeiten]]
+* [[Charaktere|High-Level Design#Charaktere]]
+* [[Items|High-Level Design#Items]]
+  * [[Waffen|High-Level Design#Waffen]]
+* [[Spielablauf|High-Level Design#Spielablauf]]
+  * [[Wellen|High-Level Design#Wellen]]
+  * [[Modi|High-Level Design#Modi]]
+* [[Steuerung und Gameplay|High-Level Designy#Steuerung und Gameplay]]
+  * [[Steuerung|High-Level Design#Steuerung]]
+  * [[UI / UX|High-Level Design#UI  UX]]
+  * [[Schwierigkeitsanpassung|High-Level Design#Schwierigkeitsanpassung]]
+  * [[Sterben / Wiederbeleben|High-Level Design#Sterben  Wiederbeleben]]
+  * [[Multiplayer|High-Level Design#Multiplayer]]
+  * [[Maps|High-Level Design#Maps]]
+
+</details>
 
 <details>
-  <summary>Gegner</summary>
+  <summary>High-Level Design</summary>
 
+* [[Allgemeines|Allgemeines]]
 * [[Gegner|Gegner]]
   * [[Bewegung / Verhalten|Gegner#Bewegung Verhalten]]
   * [[Angriffstypen|Gegner#Angriffstypen]]
   * [[Eigenschaften|Gegner#Eigenschaften]]
   * [[Belohnungen|Gegner#Belohnungen]]
+* [[Player|Player]]
+  * [[Inventar|Player#Inventar]]
+  * [[Level|Player#Level]]
+  * [[Basiswerte|Player#Basiswerte]]
+* [[Shop System|Shop System]]
+  * [[Wie bekommt man neue Waffen?|Shop System#Wie bekommt man neue Waffen]]
+  * [[Wie verbessert man Stats und Waffen?|Shop System#Wie verbessert man Stats und Waffen]]
+  * [[Zugriff|Shop System#Zugriff]]
+  * [[Währung|Shop System#Währung]]
+  * [[Kaufmöglichkeiten|Shop System#Kaufmöglichkeiten]]
+* [[Charaktere|Charaktere]]
+* [[Items|Items]]
+  * [[Waffen|Items#Waffen]]
+* [[Spielablauf|Spielablauf]]
+  * [[Wellen|Spielablauf#Wellen]]
+  * [[Modi|Spielablauf#Modi]]
+* [[Steuerung und Gameplay|Steuerung und Gameplay]]
+  * [[Steuerung|Steuerung und Gameplay#Steuerung]]
+  * [[UI / UX|Steuerung und Gameplay#UI  UX]]
+  * [[Schwierigkeitsanpassung|Steuerung und Gameplay#Schwierigkeitsanpassung]]
+  * [[Sterben / Wiederbeleben|Steuerung und Gameplay#Sterben  Wiederbeleben]]
+  * [[Multiplayer|Steuerung und Gameplay#Multiplayer]]
+  * [[Maps|Steuerung und Gameplay#Maps]]
 
 </details>
-
-<!-- Diese IDs sind die Zielmarken, zu denen die Links oben führen -->
-<h2 id="Gegner">Gegner</h2>
-<h3 id="Bewegung-Verhalten">Bewegung / Verhalten</h3>
-<h3 id="Angriffstypen">Angriffstypen</h3>
-<h3 id="Eigenschaften">Eigenschaften</h3>
-<h3 id="Belohnungen">Belohnungen</h3>
-
 
 <details>
   <summary>High-Level Design</summary>
