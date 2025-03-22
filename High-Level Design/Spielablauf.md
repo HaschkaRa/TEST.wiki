@@ -6,19 +6,16 @@
 
 \- Die Intensität der einzelnen Wellen nimmt zu (ähnlich COD Zombies) → höhere Intensität bedeutet mehr Gegner / schwerere Gegner / mehr Mini-Bosse usw.
 
-\- Vor dem Shop und nachdem man den Boss besiegt hat, bekommt man eine neue Waffe. Dabei trifft man eine Auswahl aus 3 Waffen (siehe 
-
-### **Kaufmöglichkeiten**)
+\- Vor dem Shop und nachdem man den Boss besiegt hat, bekommt man eine neue Waffe. Dabei trifft man eine Auswahl aus 3 Waffen (siehe [[Kaufmöglichkeiten|Shop System#Kaufmöglichkeiten]])
 
 \- Vor jedem Shop-Besuch gibt es einen Mini-Boss, für dessen Kill man Gold bekommt
-
-### **Wellen:**
 
 \- Eine Welle ist beendet, wenn die Zeit abgelaufen ist (z. B. 30 Sekunden)
 
 \- Nach jeder Welle gibt es eine kurze Pause (5 Sekunden), bevor die nächste beginnt
 
 \- In welcher Welle man sich befindet, wird im HUD angezeigt
+
 
 ### **Modi:**
 
