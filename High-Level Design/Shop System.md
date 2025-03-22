@@ -38,4 +38,4 @@
 
 🡪 Menü 2: Stats oder Waffe im Besitz verbessern (null oder eine Auswahl). Wenn man es sich leisten kann, kann man ein mal erneut “würfeln“ und nach den selben regeln auswählen
 
-- Neue Waffen sind kostenlos, Upgrades kosten XP, mit zunehmender Stufe teurer
+\- Neue Waffen sind kostenlos, Upgrades kosten XP, mit zunehmender Stufe teurer

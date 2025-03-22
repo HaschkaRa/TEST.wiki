@@ -1,20 +1,20 @@
 ## **Inventar:**
 
-\- Während der Wellen stehen stets alle Waffenslots zur Verfügung
+- Während der Wellen stehen stets alle Waffenslots zur Verfügung
 
 ## **Level:**
 
-\- Spieler startet immer bei Welle 1.
+- Spieler startet immer bei Welle 1.
 
-\- Kein übergreifendes Leveln zwischen Spielen (außer Gold für den Charakter-Upgrades)
+- Kein übergreifendes Leveln zwischen Spielen (außer Gold für den Charakter-Upgrades)
 
 ## **Basiswerte:**
 
-\- Leben: Startwert von 100 HP, kann durch Stats erhöht werden
+- Leben: Startwert von 100 HP, kann durch Stats erhöht werden
 
-\- Geschwindigkeit und andere Stats des Charakters: kann durch XP im Shop oder Gold im Charakter-Hauptmenü verbessert werden
+- Geschwindigkeit und andere Stats des Charakters: kann durch XP im Shop oder Gold im Charakter-Hauptmenü verbessert werden
 
-\- Stats und deren Upgrades sind für jeden Charakter individuell
+- Stats und deren Upgrades sind für jeden Charakter individuell
 
 ## ***Spezialfähigkeiten***
 
