@@ -86,10 +86,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ### Wie bekommt man neue Waffen?:
 
-- Nach jedem Bosskampf wählt man eine von drei zufälligen Waffen aus
+- siehe [[Kaufmöglichkeiten|High-Level Design#Kaufmöglichkeiten]]
 
 ### Wie verbessert man Stats und Waffen?:
 
+- siehe [[Kaufmöglichkeiten|High-Level Design#Kaufmöglichkeiten]]
 
 ### Zugriff:
 
