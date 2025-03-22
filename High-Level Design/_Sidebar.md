@@ -1,9 +1,4 @@
-<details>
-  <summary>Allgemeines</summary>
-
-  * [[Allgemeines|Allgemeines]]
-
-</details>
+* [[Allgemeines|Allgemeines]]
 
 <details>
   <summary>Gegner</summary>
@@ -72,5 +67,5 @@
     * [[Sterben / Wiederbeleben|Steuerung und Gameplay#Sterben  Wiederbeleben]]
     * [[Multiplayer|Steuerung und Gameplay#Multiplayer]]
     * [[Maps|Steuerung und Gameplay#Maps]]
-
+    
 </details>
