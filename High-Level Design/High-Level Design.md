@@ -1,3 +1,6 @@
+
+&nbsp;
+
 # **Allgemeines**
 
 Gold = übergreifende Währung für Charakter Upgrades
