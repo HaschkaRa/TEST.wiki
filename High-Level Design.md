@@ -160,7 +160,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Die Intensität der einzelnen Wellen nimmt zu (ähnlich COD Zombies) → höhere Intensität bedeutet mehr Gegner / schwerere Gegner / mehr Mini-Bosse usw.
 
-- Vor dem Shop und nachdem man den Boss besiegt hat, bekommt man eine neue Waffe. Dabei trifft man eine Auswahl aus 3 Waffen (siehe [[Kaufmöglichkeiten|Shop System#Kaufmöglichkeiten]])
+- Vor dem Shop und nachdem man den Boss besiegt hat, bekommt man eine neue Waffe. Dabei trifft man eine Auswahl aus 3 Waffen (siehe siehe [[Kaufmöglichkeiten|High-Level Design#Kaufmöglichkeiten]]
 
 - Vor jedem Shop-Besuch gibt es einen Mini-Boss, für dessen Kill man Gold bekommt
 
