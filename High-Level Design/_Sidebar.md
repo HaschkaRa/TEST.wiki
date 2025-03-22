@@ -28,8 +28,8 @@
   * [[UI / UX|High-Level Design#UI  UX]]
   * [[Schwierigkeitsanpassung|High-Level Design#Schwierigkeitsanpassung]]
   * [[Sterben / Wiederbeleben|High-Level Design#Sterben  Wiederbeleben]]
-    * [[Multiplayer|High-Level Design#Multiplayer]]
-      * [[Maps|High-Level Design#Maps]]
+  * [[Multiplayer|High-Level Design#Multiplayer]]
+  * [[Maps|High-Level Design#Maps]]
 
 </details>
 
