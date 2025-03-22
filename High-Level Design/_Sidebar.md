@@ -20,8 +20,8 @@
 * [[Charaktere|High-Level Design#Charaktere]]
 * [[Items|High-Level Design#Items]]
   * [[Waffen|High-Level Design#Waffen]]
-
 * [[Spielablauf|High-Level Design#Spielablauf]]
+
   * [[Wellen|High-Level Design#Wellen]]
   * [[Modi|High-Level Design#Modi]]
 * [[Steuerung und Gameplay|High-Level Design#Steuerung und Gameplay]]
