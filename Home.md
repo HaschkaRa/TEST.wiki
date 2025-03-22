@@ -10,7 +10,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 
 
-## [Charaktere](./Charaktere.md)
+## [Charaktere](./High-Level%20Design/Charaktere.md)
 Charaktere ist die übergreifende Währung, die für Charakter-Upgrades verwendet wird.
 
 
