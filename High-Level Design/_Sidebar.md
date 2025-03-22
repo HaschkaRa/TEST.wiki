@@ -13,16 +13,18 @@
   <details>
     <summary>Unterkategorie 1</summary>
     
+    * [[Gegner|Gegner]]
+      * [[Bewegung / Verhalten|Gegner#Bewegung Verhalten]]
       * [[Angriffstypen|Gegner#Angriffstypen]]
-      * [[Eigenschaften|Gegner#Eigenschaften]]
     
   </details>
   
   <details>
     <summary>Unterkategorie 2</summary>
     
+  * [[Gegner|Gegner]]
+    * [[Bewegung / Verhalten|Gegner#Bewegung Verhalten]]
     * [[Angriffstypen|Gegner#Angriffstypen]]
-    * [[Eigenschaften|Gegner#Eigenschaften]]
     
   </details>
 
