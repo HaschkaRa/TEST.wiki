@@ -1,7 +1,16 @@
 <details>
   <summary>abs</summary>
-  
+    * [[Allgemeines|Allgemeines]]
     <details>
+      <summary>Allgemeines</summary>
+
+        * [[Allgemeines|Allgemeines]]
+
+    </details>
+    
+</details>
+
+<details>
   <summary>Allgemeines</summary>
 
   * [[Allgemeines|Allgemeines]]
@@ -77,6 +86,3 @@
     * [[Maps|Steuerung und Gameplay#Maps]]
 
 </details>
-
-</details>
-
