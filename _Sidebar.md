@@ -3,9 +3,14 @@
       * [[Gegner|Gegner]]
     * [[Items|Items]]
     * [[Player|Player]]
-    * [[Shop%System|ShopSystem]]
+    * [[Shop System|Shop System]]
       * [[Spielablauf|Spielablauf]]
-      * [[Steuerung Und Gameplay|SteuerungUndGameplay]]
+      * [[Steuerung und Gameplay|Steuerung und Gameplay]]
+
+
+
+
+
       * [[Application|OrderingExplained#application]]
     * [[Object methods|CommonObjectUtilitiesExplained]]
       * [[equals|CommonObjectUtilitiesExplained#equals]]
