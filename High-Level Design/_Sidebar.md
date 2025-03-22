@@ -75,5 +75,8 @@
     * [[Sterben / Wiederbeleben|Steuerung und Gameplay#Sterben  Wiederbeleben]]
     * [[Multiplayer|Steuerung und Gameplay#Multiplayer]]
     * [[Maps|Steuerung und Gameplay#Maps]]
-    
+
 </details>
+
+</details>
+
