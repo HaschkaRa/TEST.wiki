@@ -1,4 +1,9 @@
-* [[Allgemeines|Allgemeines]]
+<details>
+  <summary>Gegfgfgner</summary>
+
+  * [[Allgemeines|Allgemeines]]
+
+</details>
 
 <details>
   <summary>Gegner</summary>
