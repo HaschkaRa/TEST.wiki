@@ -4,7 +4,7 @@
 * [[Allgemeines|High-Level Design#Allgemeines]]
 * [[Gegner|High-Level Design#Gegner]]
   * [[Bewegung / Verhalten|High-Level Design#Bewegung  Verhalten]]
-  * [[Angriffstypen|High-Level Design#Angriffstypen]]
+  * [[fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffAngriffstypen|High-Level Design#Angriffstypen]]
   * [[Eigenschaften|High-Level Design#Eigenschaften]]
   * [[Belohnungen|High-Level Design#Belohnungen]]
 * [[Player|High-Level Design#Player]]
