@@ -10,7 +10,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 
 
-## [Charaktere](Charaktere.md)
+## [Charaktere](/Charaktere.md)
 Charaktere ist die übergreifende Währung, die für Charakter-Upgrades verwendet wird.
 
 
