@@ -29,29 +29,29 @@
 
 <details>
   <summary>Charaktere</summary>
-    * [[Charaktere|Charaktere]]
+  * [[Charaktere|Charaktere]]
 </details>
 
 <details>
   <summary>Items</summary>
-    * [[Items|Items]]
-        * [[Waffen|Items#Waffen]]
+  * [[Items|Items]]
+    * [[Waffen|Items#Waffen]]
 </details>
 
 <details>
   <summary>Spielablauf</summary>
-    * [[Spielablauf|Spielablauf]]
-        * [[Wellen|Spielablauf#Wellen]]
-        * [[Modi|Spielablauf#Modi]]
+  * [[Spielablauf|Spielablauf]]
+    * [[Wellen|Spielablauf#Wellen]]
+    * [[Modi|Spielablauf#Modi]]
 </details>
 
 <details>
   <summary>Steuerung und Gameplay</summary>
-    * [[Steuerung und Gameplay|Steuerung und Gameplay]]
-        * [[Steuerung|Steuerung und Gameplay#Steuerung]]
-        * [[UI / UX|Steuerung und Gameplay#UI  UX]]
-        * [[Schwierigkeitsanpassung|Steuerung und Gameplay#Schwierigkeitsanpassung]]
-        * [[Sterben / Wiederbeleben|Steuerung und Gameplay#Sterben  Wiederbeleben]]
-        * [[Multiplayer|Steuerung und Gameplay#Multiplayer]]
-        * [[Maps|Steuerung und Gameplay#Maps]]
+  * [[Steuerung und Gameplay|Steuerung und Gameplay]]
+    * [[Steuerung|Steuerung und Gameplay#Steuerung]]
+    * [[UI / UX|Steuerung und Gameplay#UI  UX]]
+    * [[Schwierigkeitsanpassung|Steuerung und Gameplay#Schwierigkeitsanpassung]]
+    * [[Sterben / Wiederbeleben|Steuerung und Gameplay#Sterben  Wiederbeleben]]
+    * [[Multiplayer|Steuerung und Gameplay#Multiplayer]]
+    * [[Maps|Steuerung und Gameplay#Maps]]
 </details>
