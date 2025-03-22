@@ -48,9 +48,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Der Spieler erhält XP pro Kill, schwerere Gegner geben mehr XP
 
-*- Seltene Spezial-Items können bei schwierigen Gegnern droppen (wie Nuke, doppelte Punkte oder temporäre Buffs (durch Tränke etc) )*
+* - Seltene Spezial-Items können bei schwierigen Gegnern droppen (wie Nuke, doppelte Punkte oder temporäre Buffs (durch Tränke etc) )*
 
-*- Spezialitems bleiben bis zum Ende der Welle liegen*
+* - Spezialitems bleiben bis zum Ende der Welle liegen*
 
 &nbsp;
 
