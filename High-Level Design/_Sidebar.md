@@ -11,6 +11,7 @@
   * [[Inventar|High-Level Design#Inventar]]
   * [[Level|High-Level Design#Level]]
   * [[Basiswerte|High-Level Design#Basiswerte]]
+  * [[Spezialfähigkeiten|High-Level Design#Spezialfähigkeiten]]
 * [[Shop System|High-Level Design#Shop System]]
   * [[Wie bekommt man neue Waffen?|High-Level Design#Wie bekommt man neue Waffen]]
   * [[Wie verbessert man Stats und Waffen?|High-Level Design#Wie verbessert man Stats und Waffen]]

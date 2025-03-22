@@ -1,5 +1,4 @@
-&nbsp;
-# **Allgemeines**
+# Allgemeines
 
 Gold = übergreifende Währung für Charakter Upgrades
 
@@ -10,9 +9,10 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 *Kursiv = Optionale Features (abhängig von der verfügbaren Zeit)*
 
 &nbsp;
-# Gegner
 
-## **Bewegung / Verhalten:**
+## Gegner
+
+### Bewegung / Verhalten:
 
 - Laufen direkt auf den Spieler zu, ohne komplexes Pathfinding.
 
@@ -20,7 +20,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Verschiedenes Movement je Gegnertyp.
 
-## **Angriffstypen:**
+### Angriffstypen:
 
 - Primär Nahkampf (Schlagen, Beißen, Rammen etc.)
 
@@ -32,7 +32,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Verschiedene Ranges (es gibt Gegner, die am Rand stehen, “Base“ um sich haben etc.)
 
-## **Eigenschaften:**
+### Eigenschaften:
 
 - Unterschiedliche Lebenspunkte, Schadenswerte, Angriffsgeschwindigkeiten, Bewegungsgeschwindigkeiten, und Special Attacks
 
@@ -42,7 +42,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
     🡪 Gibt es aktuell Wenige Gegner so erhöht sich die Spawnrate, gibt es viel verringert sie sich
 
-## **Belohnungen:**
+### Belohnungen:
 
 - Der Spieler erhält XP pro Kill, schwerere Gegner geben mehr XP
 
@@ -51,19 +51,20 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 *- Spezialitems bleiben bis zum Ende der Welle liegen*
 
 &nbsp;
-# **Player**
 
-## **Inventar:**
+# Player
+
+## Inventar:
 
 - Während der Wellen stehen stets alle Waffenslots zur Verfügung
 
-## **Level:**
+## Level:
 
 - Spieler startet immer bei Welle 1.
 
 - Kein übergreifendes Leveln zwischen Spielen (außer Gold für den Charakter-Upgrades)
 
-## **Basiswerte:**
+## Basiswerte:
 
 - Leben: Startwert von 100 HP, kann durch Stats erhöht werden
 
@@ -71,23 +72,24 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Stats und deren Upgrades sind für jeden Charakter individuell
 
-## ***Spezialfähigkeiten***
+## Spezialfähigkeiten:
 
 *- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)*
 
 *- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen*
 
 &nbsp;
-# **Shop System**
 
-## **Wie bekommt man neue Waffen?:**
+# Shop System
+
+## Wie bekommt man neue Waffen?:
 
 - Nach jedem Bosskampf wählt man eine von drei zufälligen Waffen aus
 
-## **Wie verbessert man Stats und Waffen?:**
+## Wie verbessert man Stats und Waffen?:
 
 
-## **Zugriff:**
+## Zugriff:
 
 - Nach einem Bosskampf gelangt man automatisch in den Shop
 
@@ -97,7 +99,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Im Multiplayer läuft ein 10 Sek. Timer ab, sobald mindestens 50 % der Spieler auf „Fertig“ geklickt haben
 
-## **Währung:**
+## Währung:
 
 - Nur In Game Währung (XP / Gold) kann verwendet werden (kein Echtgeld)
 
@@ -107,7 +109,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - XP wird pro Kill verdient, Bosse nach allen 3 Wellen geben Gold
 
-## **Kaufmöglichkeiten:**
+## Kaufmöglichkeiten:
 
 - Stats und Waffen-Upgrades sind auf ein maximum limitiert
 
@@ -122,7 +124,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Neue Waffen sind kostenlos, Upgrades kosten XP, mit zunehmender Stufe teurer
 
 &nbsp;
-# **Charaktere**
+
+# Charaktere
 
 - Es gibt unterschiedliche Charaktere mit individuellen Stärken und Schwächen
 
@@ -137,17 +140,18 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Charakter-Stats können mit Gold einzeln im Menü gelevelt werden
 
 &nbsp;
-# **Items**
 
-## **Waffen:**
+# Items
+
+## Waffen:
 
 - Es gibt Nahkampf und Fernkampfwaffen
 
 - Waffen haben: Reichweite, Angriffsgeschwindigkeit, Schaden, Gewicht (hohes Gewicht verlangsamt Movement)
 
-# **Spielablauf**
+# Spielablauf
 
-## **Wellen:**
+## Wellen:
 
 - Nach einer sich steigernden Anzahl an Wellen gibt es einen Bosskampf, dann gelangt man in den Shop um Ausrüstung und Upgrades zu kaufen
 
@@ -164,36 +168,37 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - In welcher Welle man sich befindet, wird im HUD angezeigt
 
 
-## **Modi:**
+## Modi:
 
 - Standardmodus geht ca. 15 min, *danach kann man sich entscheiden, ob man weiterspielt oder beendet*
 
 *- Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad*
 
 &nbsp;
-# **Steuerung und Gameplay**
 
-## **Steuerung:**
+# Steuerung und Gameplay
+
+## Steuerung:
 
 - Automatisches Zielen und Schießen
 
-## **UI / UX:**
+## UI / UX:
 
 - Übersichtliches HUD mit Leben, XP, Waffenslots, der aktuellen Welle
 
-## **Schwierigkeitsanpassung:**
+## Schwierigkeitsanpassung:
 
 - Gegner skalieren mit der Spielzeit, damit es herausfordernd bleibt
 
 - Vor einem Spiel wählt der Spieler eine Map aus. Daraus ergibt sich der Schwierigkeitsgrad (Easy, Advanced und Hard). Je schwerer, desto mehr Gold bekommt man
 
-## **Sterben / Wiederbeleben:**
+## Sterben / Wiederbeleben:
 
 - Stirbt der Spieler im Singleplayer, ist das Spiel beendet
 
 - Stirbt der Spieler im Multiplayer, wird man am Ende der Welle wiederbelebt
 
-## **Multiplayer:**
+## Multiplayer:
 
 - Multiplayer ist möglich *(wenn global zu schwer, dann nur lokal über Hotspot etc.)*
 
@@ -205,7 +210,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Läuft ein Spieler aus dem Bild, wird er als kleines Dreieck etc. am Rand des Bildschirms angezeigt. Der Bildschirm zoomt nicht raus
 
-## **Maps:**
+## Maps:
 
 - Maps werden nicht live generiert
 
