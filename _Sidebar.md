@@ -5,7 +5,7 @@
     * [[Player|Player]]
     * [[Shop%System|ShopSystem]]
       * [[Spielablauf|Spielablauf]]
-      * [[SteuerungUndGameplay|SteuerungUndGameplay]]
+      * [[Steuerung Und Gameplay|SteuerungUndGameplay]]
       * [[Application|OrderingExplained#application]]
     * [[Object methods|CommonObjectUtilitiesExplained]]
       * [[equals|CommonObjectUtilitiesExplained#equals]]
