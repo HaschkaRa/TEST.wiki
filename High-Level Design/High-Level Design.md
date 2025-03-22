@@ -8,9 +8,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 *Kursiv = Optionale Features (abhängig von der verfügbaren Zeit)*
 
-
-
-
+\
+\
 # **Gegner**
 
 ## **Bewegung / Verhalten:**
@@ -20,9 +19,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - In höheren Wellen steigt der Schwierigkeitsgrad → Gegner haben mehr Leben, sind schneller etc.
 
 - Verschiedenes Movement je Gegnertyp.
-
-
-
+\
+\
 ## **Angriffstypen:**
 
 - Primär Nahkampf (Schlagen, Beißen, Rammen etc.)
@@ -34,7 +32,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Spezialgegner/Bosse haben ein einzigartiges Design so dass sie klar unterscheidbar sind.
 
 - Verschiedene Ranges (es gibt Gegner, die am Rand stehen, “Base“ um sich haben etc.)
-
+\
+\
 
 ## **Eigenschaften:**
 
@@ -45,6 +44,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Spawnrate variiert je nach aktueller Anzahl der Gegner (aber konstant :) )
 
     🡪 Gibt es aktuell Wenige Gegner so erhöht sich die Spawnrate, gibt es viel verringert sie sich
+
+\
+\
 
 ## **Belohnungen:**
 
