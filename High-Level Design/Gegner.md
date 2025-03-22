@@ -26,12 +26,12 @@
 
 - Spawnrate variiert je nach aktueller Anzahl der Gegner (aber konstant :) )
 
-🡪 Gibt es aktuell Wenige Gegner so erhöht sich die Spawnrate, gibt es viel verringert sie sich
+    🡪 Gibt es aktuell Wenige Gegner so erhöht sich die Spawnrate, gibt es viel verringert sie sich
 
 ## **Belohnungen:**
 
 - Der Spieler erhält XP pro Kill, schwerere Gegner geben mehr XP
 
-***- Seltene Spezial-Items können bei schwierigen Gegnern droppen (wie Nuke, doppelte Punkte oder temporäre Buffs (durch Tränke etc) )*** 
+*- Seltene Spezial-Items können bei schwierigen Gegnern droppen (wie Nuke, doppelte Punkte oder temporäre Buffs (durch Tränke etc) )*
 
-***- Spezialitems bleiben bis zum Ende der Welle liegen*** 
+*- Spezialitems bleiben bis zum Ende der Welle liegen*

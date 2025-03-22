@@ -18,6 +18,6 @@
 
 ## ***Spezialfähigkeiten***
 
-***- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)***
+*- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)*
 
-***- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen***
+*- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen*

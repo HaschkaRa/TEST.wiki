@@ -17,6 +17,6 @@
 
 ## **Modi:**
 
-- <p>Standardmodus geht ca. 15 min, ***danach kann man sich entscheiden, ob man weiterspielt oder beendet***
+- Standardmodus geht ca. 15 min, *danach kann man sich entscheiden, ob man weiterspielt oder beendet*
 
-***- Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad***
+*- Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad*

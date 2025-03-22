@@ -20,7 +20,7 @@
 
 ## **Multiplayer:**
 
-- Multiplayer ist möglich ***(wenn global zu schwer, dann nur lokal über Hotspot etc.)***
+- Multiplayer ist möglich *(wenn global zu schwer, dann nur lokal über Hotspot etc.)*
 
 - Bis zu 4 Spieler
 

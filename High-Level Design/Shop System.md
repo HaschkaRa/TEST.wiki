@@ -33,8 +33,8 @@
 
 - Nach jedem Boss werden 2 Menüs mit jeweils 3 Items angezeigt:
 
-- 🡪 Menü 1: Neue Waffe auswählen (man muss genau eine auswählen)
+    🡪 Menü 1: Neue Waffe auswählen (man muss genau eine auswählen)
 
-- 🡪 Menü 2: Stats oder Waffe im Besitz verbessern (null oder eine Auswahl). Wenn man es sich leisten kann, kann man ein mal erneut “würfeln“ und nach den selben regeln auswählen
+    🡪 Menü 2: Stats oder Waffe im Besitz verbessern (null oder eine Auswahl). Wenn man es sich leisten kann, kann man ein mal erneut “würfeln“ und nach den selben regeln auswählen
 
 - Neue Waffen sind kostenlos, Upgrades kosten XP, mit zunehmender Stufe teurer
