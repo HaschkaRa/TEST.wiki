@@ -1,5 +1,4 @@
 &nbsp;
-
 # **Allgemeines**
 
 Gold = übergreifende Währung für Charakter Upgrades
@@ -52,7 +51,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 *- Spezialitems bleiben bis zum Ende der Welle liegen*
 
 &nbsp;
-
 # **Player**
 
 ## **Inventar:**
@@ -80,7 +78,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 *- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen*
 
 &nbsp;
-
 # **Shop System**
 
 ## **Wie bekommt man neue Waffen?:**
@@ -125,7 +122,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Neue Waffen sind kostenlos, Upgrades kosten XP, mit zunehmender Stufe teurer
 
 &nbsp;
-
 # **Charaktere**
 
 - Es gibt unterschiedliche Charaktere mit individuellen Stärken und Schwächen
@@ -141,7 +137,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Charakter-Stats können mit Gold einzeln im Menü gelevelt werden
 
 &nbsp;
-
 # **Items**
 
 ## **Waffen:**
@@ -176,7 +171,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 *- Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad*
 
 &nbsp;
-
 # **Steuerung und Gameplay**
 
 ## **Steuerung:**
