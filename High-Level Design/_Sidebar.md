@@ -2,11 +2,13 @@
 
 <details>
   <summary>Gegner</summary>
+
   * [[Gegner|Gegner]]
     * [[Bewegung / Verhalten|Gegner#Bewegung Verhalten]]
     * [[Angriffstypen|Gegner#Angriffstypen]]
     * [[Eigenschaften|Gegner#Eigenschaften]]
     * [[Belohnungen|Gegner#Belohnungen]]
+    
 </details>
 
 <details>
