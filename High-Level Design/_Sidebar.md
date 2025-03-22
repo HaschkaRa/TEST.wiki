@@ -13,8 +13,8 @@
   <details>
     <summary>Unterkategorie 1</summary>
     
-    * [[Unterpunkt 1|Unterpunkt1]]
-    * [[Unterpunkt 2|Unterpunkt2]]
+      * [[Unterpunkt 1|Unterpunkt1]]
+      * [[Unterpunkt 2|Unterpunkt2]]
     
   </details>
   
