@@ -1,5 +1,3 @@
-# **Gegner:**
-
 ## **Bewegung / Verhalten:**
 
 \- Laufen direkt auf den Spieler zu, ohne komplexes Pathfinding.
