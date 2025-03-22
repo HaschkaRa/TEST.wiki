@@ -175,7 +175,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Standardmodus geht ca. 15 min, *danach kann man sich entscheiden, ob man weiterspielt oder beendet*
 
-*- Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad*
+* - Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad*
 
 &nbsp;
 
