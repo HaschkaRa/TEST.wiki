@@ -1,6 +1,6 @@
-## <span style="color:#0070c0"><b>Items</b></span>
+# **Items:**
 
-### **Waffen:**
+## **Waffen:**
 
 \- Es gibt Nahkampf und Fernkampfwaffen
 

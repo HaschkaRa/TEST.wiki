@@ -1,16 +1,16 @@
-## <span style="color:#0070c0"><b>Player</b></span>
+# **Player:**
 
-### **Inventar:**
+## **Inventar:**
 
 \- Während der Wellen stehen stets alle Waffenslots zur Verfügung
 
-### **Level:**
+## **Level:**
 
 \- Spieler startet immer bei Welle 1.
 
 \- Kein übergreifendes Leveln zwischen Spielen (außer Gold für den Charakter-Upgrades)
 
-### **Basiswerte:**
+## **Basiswerte:**
 
 \- Leben: Startwert von 100 HP, kann durch Stats erhöht werden
 
@@ -18,8 +18,8 @@
 
 \- Stats und deren Upgrades sind für jeden Charakter individuell
 
-### <span style="text-decoration: underline; text-decoration-color: yellow;"><b>Spezialfähigkeiten:</b></span>
+## ***Spezialfähigkeiten***
 
-<span style="text-decoration: underline; text-decoration-color: yellow;">- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)</span>
+***\- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)***
 
-<span style="text-decoration: underline; text-decoration-color: yellow;">- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen</span>
+***\- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen***

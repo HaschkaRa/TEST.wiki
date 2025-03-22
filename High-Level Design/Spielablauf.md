@@ -1,6 +1,6 @@
-## <span style="color:#0070c0"><b>Spielablauf</b></span>
+# **Spielablauf:**
 
-### **Wellen:**
+## **Wellen:**
 
 \- Nach einer sich steigernden Anzahl an Wellen gibt es einen Bosskampf, dann gelangt man in den Shop um Ausrüstung und Upgrades zu kaufen
 
@@ -17,8 +17,8 @@
 \- In welcher Welle man sich befindet, wird im HUD angezeigt
 
 
-### **Modi:**
+## **Modi:**
 
-\- <p>Standardmodus geht ca. 15 min, <span style="text-decoration: underline; text-decoration-color: yellow;">danach kann man sich entscheiden, ob man weiterspielt oder beendet</span></p>
+\- <p>Standardmodus geht ca. 15 min, ***danach kann man sich entscheiden, ob man weiterspielt oder beendet***
 
-<p style="text-decoration: underline; text-decoration-color: yellow;">- Endlosmodus nach 15 min → unendlich viele Wellen mit steigendem Schwierigkeitsgrad</p>
+***\- Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad***

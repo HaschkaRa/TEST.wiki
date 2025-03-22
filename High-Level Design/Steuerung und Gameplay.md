@@ -1,28 +1,28 @@
-## <span style="color:#0070c0"><b>Steuerung und Gameplay</b></span>
+# **Steuerung und Gameplay**
 
-### **Steuerung:**
+## **Steuerung:**
 
 \- Automatisches Zielen und Schießen
 
-### **UI / UX:**
+## **UI / UX:**
 
 \- Übersichtliches HUD mit Leben, XP, Waffenslots, der aktuellen Welle
 
-### **Schwierigkeitsanpassung:**
+## **Schwierigkeitsanpassung:**
 
 \- Gegner skalieren mit der Spielzeit, damit es herausfordernd bleibt
 
 \- Vor einem Spiel wählt der Spieler eine Map aus. Daraus ergibt sich der Schwierigkeitsgrad (Easy, Advanced und Hard). Je schwerer, desto mehr Gold bekommt man
 
-### **Sterben / Wiederbeleben:**
+## **Sterben / Wiederbeleben:**
 
 \- Stirbt der Spieler im Singleplayer, ist das Spiel beendet
 
 \- Stirbt der Spieler im Multiplayer, wird man am Ende der Welle wiederbelebt
 
-### **Multiplayer:**
+## **Multiplayer:**
 
-\- Multiplayer ist möglich <p style="text-decoration: underline; text-decoration-color: yellow;">(wenn global zu schwer, dann nur lokal über Hotspot etc.)</p>
+\- Multiplayer ist möglich ***(wenn global zu schwer, dann nur lokal über Hotspot etc.)***
 
 \- Bis zu 4 Spieler
 
@@ -32,7 +32,7 @@
 
 \- Läuft ein Spieler aus dem Bild, wird er als kleines Dreieck etc. am Rand des Bildschirms angezeigt. Der Bildschirm zoomt nicht raus
 
-### **Maps:**
+## **Maps:**
 
 \- Maps werden nicht live generiert
 

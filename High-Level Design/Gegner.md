@@ -1,6 +1,6 @@
-## <span style="color:#0070c0"><b>Gegner</b></span>
+# **Gegner:**
 
-### **Bewegung / Verhalten:**
+## **Bewegung / Verhalten:**
 
 \- Laufen direkt auf den Spieler zu, ohne komplexes Pathfinding.
 
@@ -8,7 +8,7 @@
 
 \- Verschiedenes Movement je Gegnertyp.
 
-### **Angriffstypen:**
+## **Angriffstypen:**
 
 \- Primär Nahkampf (Schlagen, Beißen, Rammen etc.)
 
@@ -20,7 +20,7 @@
 
 \- Verschiedene Ranges (es gibt Gegner, die am Rand stehen, “Base“ um sich haben etc.)
 
-### **Eigenschaften:**
+## **Eigenschaften:**
 
 \- Unterschiedliche Lebenspunkte, Schadenswerte, Angriffsgeschwindigkeiten, Bewegungsgeschwindigkeiten, und Special Attacks
 
@@ -30,11 +30,10 @@
 
 🡪 Gibt es aktuell Wenige Gegner so erhöht sich die Spawnrate, gibt es viel verringert sie sich
 
-### **Belohnungen:**
+## **Belohnungen:**
 
 \- Der Spieler erhält XP pro Kill, schwerere Gegner geben mehr XP
 
-<span style="text-decoration: underline; text-decoration-color: yellow;">- Seltene Spezial-Items können bei schwierigen Gegnern droppen (wie Nuke, doppelte Punkte oder temporäre Buffs (durch Tränke etc) )</span>
+***\- Seltene Spezial-Items können bei schwierigen Gegnern droppen (wie Nuke, doppelte Punkte oder temporäre Buffs (durch Tränke etc) )*** 
 
-
-<span style="text-decoration: underline; text-decoration-color: yellow;">- Spezialitems bleiben bis zum Ende der Welle liegen</span>
+*** \- Spezialitems bleiben bis zum Ende der Welle liegen*** 

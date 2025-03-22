@@ -1,4 +1,4 @@
-## <span style="color:#0070c0"><b>Charaktere</b></span>
+# **Charaktere:**
 
 \- Es gibt unterschiedliche Charaktere mit individuellen Stärken und Schwächen
 

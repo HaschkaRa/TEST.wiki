@@ -1,14 +1,14 @@
-## <span style="color:#0070c0"><b>Shop System</b></span>
+# **Shop System:**
 
-### **Wie bekommt man neue Waffen?:**
+## **Wie bekommt man neue Waffen?:**
 
 \- Nach jedem Bosskampf wählt man eine von drei zufälligen Waffen aus
 
-### **Wie verbessert man Stats und Waffen?:**
+## **Wie verbessert man Stats und Waffen?:**
 
 \-
 
-### **Zugriff:**
+## **Zugriff:**
 
 \- Nach einem Bosskampf gelangt man automatisch in den Shop
 
@@ -18,7 +18,7 @@
 
 \- Im Multiplayer läuft ein 10 Sek. Timer ab, sobald mindestens 50 % der Spieler auf „Fertig“ geklickt haben
 
-### **Währung:**
+## **Währung:**
 
 \- Nur In Game Währung (XP / Gold) kann verwendet werden (kein Echtgeld)
 
@@ -28,7 +28,7 @@
 
 \- XP wird pro Kill verdient, Bosse nach allen 3 Wellen geben Gold
 
-### **Kaufmöglichkeiten:**
+## **Kaufmöglichkeiten:**
 
 \- Stats und Waffen-Upgrades sind auf ein maximum limitiert
 
