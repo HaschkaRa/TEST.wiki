@@ -7,20 +7,12 @@ XP = Währung innerhalb eines Spiels
 Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt schwerer werden. Alle 3 Wellen gelangt der Spieler in den Shop.
 
 *Kursiv = Optionale Features (abhängig von der verfügbaren Zeit)*
- 
-  
-   
+
+&nbsp;
 
 # **Gegner**
 
 ## **Bewegung / Verhalten:**
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
 
 - Laufen direkt auf den Spieler zu, ohne komplexes Pathfinding.
 
@@ -58,6 +50,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 *- Spezialitems bleiben bis zum Ende der Welle liegen*
 
+&nbsp;
+
 # **Player**
 
 ## **Inventar:**
@@ -83,6 +77,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 *- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)*
 
 *- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen*
+
+&nbsp;
 
 # **Shop System**
 
@@ -127,6 +123,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Neue Waffen sind kostenlos, Upgrades kosten XP, mit zunehmender Stufe teurer
 
+&nbsp;
+
 # **Charaktere**
 
 - Es gibt unterschiedliche Charaktere mit individuellen Stärken und Schwächen
@@ -140,6 +138,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - In game gesammeltes Gold wird nach jedem Spiel addiert und gesammelt. Damit kann man dann neue Charaktere freischalten. Bedingung ist, dass man mindestens bis zum Endlos-Modus gespielt hat
 
 - Charakter-Stats können mit Gold einzeln im Menü gelevelt werden
+
+&nbsp;
 
 # **Items**
 
@@ -173,6 +173,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Standardmodus geht ca. 15 min, *danach kann man sich entscheiden, ob man weiterspielt oder beendet*
 
 *- Endlosmodus nach 15 min 🡪 unendlich viele Wellen mit steigendem Schwierigkeitsgrad*
+
+&nbsp;
 
 # **Steuerung und Gameplay**
 
