@@ -1,6 +1,6 @@
 * [[Allgemeines|Allgemeines]]
     * [[Gegner|Gegner]]
-        * [[Bewegung / Verhalten|Gegner#fdf-df]]
+        * [[Bewegung / Verhalten|Gegner#fdf df]]
     * [[Player|Player]]
     * [[Shop System|Shop System]]
     * [[Charaktere|Charaktere]]
