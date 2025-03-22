@@ -1,3 +1,15 @@
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    let details = document.querySelectorAll("details");
+    
+    details.forEach(function(detail) {
+      detail.addEventListener("click", function(event) {
+        event.stopPropagation(); // Verhindert das Schließen
+      });
+    });
+  });
+</script>
+
 <details>
   <summary>High-Level Design</summary>
 
