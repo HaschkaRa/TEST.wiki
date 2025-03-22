@@ -1,15 +1,4 @@
-<details>
-  <summary>Hauptkategorie</summary>
 
-  * [[Allgemeines|Allgemeines]]
-
-  <details>
-    <summary>Unterkategorie</summary>
-
-    * [[Unterpunkt 1|Unterpunkt1]]
-    * [[Unterpunkt 2|Unterpunkt2]]
-
-  </details>
 
 </details>
 
