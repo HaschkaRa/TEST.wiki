@@ -3,7 +3,7 @@
 
 * [[Allgemeines|High-Level Design#Allgemeines]]
 * [[Gegner|High-Level Design#Gegner]]
-  * [[Bewegung / Verhalten|High-Level Design#Bewegung / Verhalten]]
+  * [[Bewegung / Verhalten|High-Level Design#Bewegung  Verhalten]]
   * [[Angriffstypen|High-Level Design#Angriffstypen]]
   * [[Eigenschaften|High-Level Design#Eigenschaften]]
   * [[Belohnungen|High-Level Design#Belohnungen]]
@@ -20,10 +20,11 @@
 * [[Charaktere|High-Level Design#Charaktere]]
 * [[Items|High-Level Design#Items]]
   * [[Waffen|High-Level Design#Waffen]]
+
 * [[Spielablauf|High-Level Design#Spielablauf]]
   * [[Wellen|High-Level Design#Wellen]]
   * [[Modi|High-Level Design#Modi]]
-* [[Steuerung und Gameplay|High-Level Designy#Steuerung und Gameplay]]
+* [[Steuerung und Gameplay|High-Level Design#Steuerung und Gameplay]]
   * [[Steuerung|High-Level Design#Steuerung]]
   * [[UI / UX|High-Level Design#UI  UX]]
   * [[Schwierigkeitsanpassung|High-Level Design#Schwierigkeitsanpassung]]
