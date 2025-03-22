@@ -1,7 +1,3 @@
-
-
-</details>
-
 <details>
   <summary>Allgemeines</summary>
 
