@@ -21,6 +21,12 @@
 
 </details>
 
+<!-- Diese IDs sind die Zielmarken, zu denen die Links oben führen -->
+<h2 id="Gegner">Gegner</h2>
+<h3 id="Bewegung-Verhalten">Bewegung / Verhalten</h3>
+<h3 id="Angriffstypen">Angriffstypen</h3>
+<h3 id="Eigenschaften">Eigenschaften</h3>
+<h3 id="Belohnungen">Belohnungen</h3>
 
 
 <details>
