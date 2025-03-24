@@ -12,8 +12,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 ## Gegner
 
 ### Bewegung / Verhalten:
@@ -53,8 +51,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 ## Player
 
 ### Inventar:
@@ -79,8 +75,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Nach jedem Shop-Besuch wird sie erneut aufgeladen
 
 &nbsp;
-
----
 
 ## Shop System
 
@@ -116,8 +110,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 ## Charaktere
 
 - Unterschiedliche Charaktere mit individuellen Stärken/Schwächen
@@ -129,8 +121,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 ## Items
 
 ### Waffen:
@@ -139,8 +129,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Attribute: **Reichweite, Angriffsgeschwindigkeit, Schaden, Gewicht** (hohes Gewicht verlangsamt Movement)
 
 &nbsp;
-
----
 
 ## Spielablauf
 
@@ -158,8 +146,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - **Endlosmodus:** unendlich viele Wellen mit steigendem Schwierigkeitsgrad
 
 &nbsp;
-
----
 
 ## Steuerung und Gameplay
 
@@ -185,8 +171,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 ## Multiplayer
 
 - Multiplayer ist möglich (ggf. lokal über Hotspot)
@@ -196,8 +180,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Spieler außerhalb des Bildes → **als Dreieck am Rand angezeigt** (kein Zoom-Out)
 
 &nbsp;
-
----
 
 ## Maps
 
