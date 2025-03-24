@@ -12,8 +12,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
-&nbsp;
-
 ---
 
 ## Gegner
