@@ -8,7 +8,7 @@
 
 Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt schwerer werden. Alle 3 Wellen gelangt der Spieler in den Shop.
 
-**Gelb = Optionale Features** (abhängig von der verfügbaren Zeit)
+***Kursiv = Optionale Features (abhängig von der verfügbaren Zeit)***
 
 &nbsp;
 
@@ -32,7 +32,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
   - Sprungangriffe nach vorne
   - Erhöhte Angriffsgeschwindigkeit etc.
 - Spezialgegner/Bosse haben ein einzigartiges Design zur klaren Unterscheidung.
-- Verschiedene Ranges (z. B. Gegner, die am Rand stehen und eine "Base" um sich haben).
+- *Verschiedene Ranges (z. B. Gegner, die am Rand stehen und eine "Base" um sich haben).*
 
 ### Eigenschaften:
 
@@ -45,11 +45,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 ### Belohnungen:
 
 - Spieler erhält **XP pro Kill**, schwerere Gegner geben mehr XP
-- Seltene Spezial-Items können bei schwierigen Gegnern droppen:
-  - **Nuke**
-  - **Doppelte Punkte**
-  - **Temporäre Buffs (z. B. durch Tränke)**
-- Spezialitems bleiben bis zum Ende der Welle liegen
+- *Seltene Spezial-Items können bei schwierigen Gegnern droppen:*
+  - ***Nuke***
+  - ***Doppelte Punkte***
+  - ***Temporäre Buffs (z. B. durch Tränke)***
+- *Spezialitems bleiben bis zum Ende der Welle liegen*
 
 &nbsp;
 
@@ -72,11 +72,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - **Geschwindigkeit und andere Stats** können durch XP im Shop oder Gold im Charakter-Hauptmenü verbessert werden
 - **Stats und Upgrades sind für jeden Charakter individuell**
 
-### Spezialfähigkeiten:
+### *Spezialfähigkeiten:*
 
-- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)
-- Spezialfähigkeit kann einmal pro **Runde** (zwischen Shop-Besuchen) eingesetzt werden
-- Nach jedem Shop-Besuch wird sie erneut aufgeladen
+- *Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)*
+- *Spezialfähigkeit kann einmal pro **Runde** (zwischen Shop-Besuchen) eingesetzt werden*
+- *Nach jedem Shop-Besuch wird sie erneut aufgeladen*
 
 &nbsp;
 
@@ -154,8 +154,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ### Modi:
 
-- **Standardmodus:** ca. **15 Minuten**, danach kann man weiterspielen oder beenden
-- **Endlosmodus:** unendlich viele Wellen mit steigendem Schwierigkeitsgrad
+- **Standardmodus:** ca. **15 Minuten**, *danach kann man weiterspielen oder beenden*
+- ***Endlosmodus:*** *unendlich viele Wellen mit steigendem Schwierigkeitsgrad*
 
 &nbsp;
 
@@ -170,7 +170,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 ### UI / UX:
 
 - Übersichtliches HUD mit **Leben, XP, Waffenslots, aktuelle Welle**
-- **Run History** auf dem Home-Screen (Stats)
+- ***Run History*** *auf dem Home-Screen (Stats)*
 
 ### Schwierigkeitsanpassung:
 
