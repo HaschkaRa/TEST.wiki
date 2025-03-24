@@ -10,10 +10,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ***Kursiv = Optionale Features (abhängig von der verfügbaren Zeit)***
 
----
-
 &nbsp;
-
+---
 ## Gegner
 
 ### Bewegung / Verhalten:
