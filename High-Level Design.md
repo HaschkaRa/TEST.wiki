@@ -13,6 +13,8 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ---
 
+&nbsp;
+
 ## Gegner
 
 ### Bewegung / Verhalten:
