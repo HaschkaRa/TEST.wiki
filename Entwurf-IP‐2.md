@@ -51,9 +51,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Player**
 ### **Inventar:**
@@ -75,9 +75,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Shop System**
 ### **Wie bekommt man neue Waffen?**
@@ -107,9 +107,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Charaktere**
 - Unterschiedliche Charaktere mit individuellen Stärken/Schwächen
@@ -121,9 +121,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Items**
 ### **Waffen:**
@@ -132,9 +132,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Spielablauf**
 ### **Wellen:**
@@ -150,9 +150,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Steuerung und Gameplay**
 ### **Steuerung:**
@@ -173,9 +173,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Multiplayer**
 - Multiplayer ist möglich (ggf. lokal über Hotspot)
@@ -186,9 +186,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
----
-
 &nbsp;
+
+---
 
 ## **Maps**
 - Maps werden **nicht live generiert**
