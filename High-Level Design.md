@@ -94,13 +94,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ### Zugriff:
 
-- Nach einem Bosskampf gelangt man automatisch in den Shop
+- Nach einem erfolgreichen Bosskampf gelangt man automatisch in den Shop
 
 - Im Singleplayer schließt der Shop automatisch nach einer einer Minute, oder jederzeit durch einen Button
 
 - Bei der Waffenauswahl hat man 10 Sek. Zeit um eine der drei Waffen zu wählen, Ansonsten wird zufällig eine der drei ausgewählt
-
-- Im Multiplayer läuft ein 10 Sek. Timer ab, sobald mindestens 50 % der Spieler auf „Fertig“ geklickt haben
 
 ### Währung:
 
@@ -188,6 +186,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 ### UI / UX:
 
 - Übersichtliches HUD mit Leben, XP, Waffenslots, der aktuellen Welle
+* - Run history auf dem Home screen (Stats)*
 
 ### Schwierigkeitsanpassung:
 
