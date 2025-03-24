@@ -55,6 +55,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
+---
 ## Player
 
 ### Inventar:
@@ -83,6 +84,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
+---
 ## Shop System
 
 ### Wie bekommt man neue Waffen?:
@@ -127,6 +129,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
+---
 ## Charaktere
 
 - Es gibt unterschiedliche Charaktere mit individuellen Stärken und Schwächen
@@ -143,6 +146,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
+---
 ## Items
 
 ### Waffen:
@@ -151,6 +155,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Waffen haben: Reichweite, Angriffsgeschwindigkeit, Schaden, Gewicht (hohes Gewicht verlangsamt Movement)
 
+&nbsp;
+
+---
 ## Spielablauf
 
 ### Wellen:
@@ -178,6 +185,7 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
+---
 ## Steuerung und Gameplay
 
 ### Steuerung:
