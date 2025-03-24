@@ -53,8 +53,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
-&nbsp;
-
 ---
 
 ## Player
@@ -79,8 +77,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)
 - Spezialfähigkeit kann einmal pro **Runde** (zwischen Shop-Besuchen) eingesetzt werden
 - Nach jedem Shop-Besuch wird sie erneut aufgeladen
-
-&nbsp;
 
 &nbsp;
 
@@ -120,8 +116,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
-&nbsp;
-
 ---
 
 ## Charaktere
@@ -135,8 +129,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
-&nbsp;
-
 ---
 
 ## Items
@@ -145,8 +137,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - Nahkampf- und Fernkampfwaffen
 - Attribute: **Reichweite, Angriffsgeschwindigkeit, Schaden, Gewicht** (hohes Gewicht verlangsamt Movement)
-
-&nbsp;
 
 &nbsp;
 
@@ -166,8 +156,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 - **Standardmodus:** ca. **15 Minuten**, danach kann man weiterspielen oder beenden
 - **Endlosmodus:** unendlich viele Wellen mit steigendem Schwierigkeitsgrad
-
-&nbsp;
 
 &nbsp;
 
@@ -197,8 +185,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
-&nbsp;
-
 ---
 
 ## Multiplayer
@@ -208,8 +194,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Verlässt ein Spieler vor dem Endlosmodus → Wellen passen sich an, Spieler erhält kein Gold
 - **Mehr Spieler = mehr/härtere Gegner**
 - Spieler außerhalb des Bildes → **als Dreieck am Rand angezeigt** (kein Zoom-Out)
-
-&nbsp;
 
 &nbsp;
 
