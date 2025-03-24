@@ -1,4 +1,3 @@
-
 # High-Level Design
 
 ## Allgemeines
