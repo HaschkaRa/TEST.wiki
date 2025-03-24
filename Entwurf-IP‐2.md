@@ -11,6 +11,9 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 **Gelb = Optionale Features** (abhängig von der verfügbaren Zeit)
 
+&nbsp;
+&nbsp;
+
 ---
 
 ## **Gegner**
@@ -45,7 +48,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
   - **Temporäre Buffs (z. B. durch Tränke)**
 - Spezialitems bleiben bis zum Ende der Welle liegen
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Player**
 ### **Inventar:**
@@ -65,7 +72,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - Spezialfähigkeit kann einmal pro **Runde** (zwischen Shop-Besuchen) eingesetzt werden
 - Nach jedem Shop-Besuch wird sie erneut aufgeladen
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Shop System**
 ### **Wie bekommt man neue Waffen?**
@@ -93,7 +104,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
   2. **Stats/Waffe verbessern** (null oder eine Auswahl, erneutes "Würfeln" möglich)
   - **Neue Waffen sind kostenlos, Upgrades kosten XP** (steigende Kosten pro Stufe)
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Charaktere**
 - Unterschiedliche Charaktere mit individuellen Stärken/Schwächen
@@ -103,14 +118,22 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - **Gold wird pro Spiel gesammelt**, Charakter-Upgrades nur nach Erreichen des Endlos-Modus verfügbar
 - Charakter-Stats können mit Gold im Menü gelevelt werden
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Items**
 ### **Waffen:**
 - Nahkampf- und Fernkampfwaffen
 - Attribute: **Reichweite, Angriffsgeschwindigkeit, Schaden, Gewicht** (hohes Gewicht verlangsamt Movement)
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Spielablauf**
 ### **Wellen:**
@@ -124,7 +147,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - **Standardmodus:** ca. **15 Minuten**, danach kann man weiterspielen oder beenden
 - **Endlosmodus:** unendlich viele Wellen mit steigendem Schwierigkeitsgrad
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Steuerung und Gameplay**
 ### **Steuerung:**
@@ -143,7 +170,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - **Singleplayer:** Stirbt der Spieler, ist das Spiel **beendet**
 - **Multiplayer:** Stirbt ein Spieler, wird er am **Ende der Welle wiederbelebt**
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Multiplayer**
 - Multiplayer ist möglich (ggf. lokal über Hotspot)
@@ -152,7 +183,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 - **Mehr Spieler = mehr/härtere Gegner**
 - Spieler außerhalb des Bildes → **als Dreieck am Rand angezeigt** (kein Zoom-Out)
 
+&nbsp;
+
 ---
+
+&nbsp;
 
 ## **Maps**
 - Maps werden **nicht live generiert**
