@@ -47,6 +47,10 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 &nbsp;
 
+---
+
+&nbsp;
+
 ## Player
 
 ### Inventar:
@@ -68,6 +72,10 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 *- Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)*
 *- Spezialfähigkeit kann einmal pro “Runde“ (eine Runde ist der Zeitraum zwischen den Shop besuchen) eingesetzt werden und sollte nicht zu stark sein. Nach jedem Shop-Besuch wird sie erneut aufgeladen*
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -103,6 +111,10 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
     🡪 Menü 1: Neue Waffe auswählen (man muss genau eine auswählen)
     🡪 Menü 2: Stats oder Waffe im Besitz verbessern (null oder eine Auswahl). Wenn man es sich leisten kann, kann man ein mal erneut “würfeln“ und nach den selben regeln auswählen
 - Neue Waffen sind kostenlos, Upgrades kosten XP, mit zunehmender Stufe teurer
+
+&nbsp;
+
+---
 
 &nbsp;
 
