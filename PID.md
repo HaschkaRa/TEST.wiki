@@ -102,7 +102,7 @@ Ron Seifried
 
 1. [Projektdefinition](#projektdefinition)  
    1. [Hintergrund des Projektes](#hintergrund-des-projektes)
-   2. [Gewünschte Ziele und Ergebnisse](#1.ii-gewünschte-ziele-und-ergebnisse)
+   2. [Gewünschte Ziele und Ergebnisse](#1.ii gewünschte-ziele-und-ergebnisse)
    3. [Projektumfang und Ausschlüsse](#projektumfang-und-ausschluesse)
    4. [Einschränkungen, Randbedingungen und Ausnahmen](#einschraenkungen-randbedingungen-und-ausnahmen)
    5. [Benutzer und alle anderen bekannten Interessengruppen](#benutzer-und-alle-anderen-bekannten-interessengruppen)
