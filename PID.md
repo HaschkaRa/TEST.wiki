@@ -48,8 +48,8 @@ Ron Seifried
 ## Inhalt
 
 1. [Projektdefinition](#projektdefinition)  
-   1.1 [Hintergrund des Projektes](#Hintergrund-des-Projektes)
-   2.2 [Gewünschte Ziele und Ergebnisse](#Gewünschte Ziele und Ergebnisse)
+   1. [Hintergrund des Projektes](#Hintergrund-des-Projektes)
+   2. [Gewünschte Ziele und Ergebnisse](#Gewünschte Ziele und Ergebnisse)
    3. [Projektumfang und Ausschlüsse](#Projektumfang und Ausschlüsse)
    4. [Einschränkungen, Randbedingungen und Ausnahmen](#Einschränkungen, Randbedingungen und Ausnahmen)
    5. [Benutzer und alle anderen bekannten Interessengruppen](#Benutzer und alle anderen bekannten Interessengruppen)
@@ -153,15 +153,15 @@ Definition der Art und Weise, wie das Projekt die im Business Case ausgewählte 
 
 ## 3. Business Case
 
-### 3.1 Managementzusammenfassung
-### 3.2 Gründe
-### 3.3 Optionen
-### 3.4 Erwarteter Nutzen und Nutzentoleranz
-### 3.5 Erwartete negative Nebeneffekte
-### 3.6 Zeitrahmen
-### 3.7 Kosten
-### 3.8 Investitionsrechnung
-### 3.9 Hauptrisiken
+### 3.i Managementzusammenfassung
+### 3.ii Gründe
+### 3.iii Optionen
+### 3.iv Erwarteter Nutzen und Nutzentoleranz
+### 3.v Erwartete negative Nebeneffekte
+### 3.vi Zeitrahmen
+### 3.vii Kosten
+### 3.viii Investitionsrechnung
+### 3.x Hauptrisiken
 
 ---
 
@@ -177,79 +177,79 @@ Rollenbeschreibung für Teammitglieder und Ressourcen.
 
 ## 6. Qualitätsmanagementstrategie
 
-### 6.1 Einführung inklusive Zweck, Ziele und Umfang
-### 6.2 Qualitätsmanagementverfahren
-#### 6.2.1 Qualitätsplanung
-#### 6.2.2 Qualitätskontrolle
-#### 6.2.3 Qualitätssicherung
-### 6.3 Tools und Techniken
-### 6.4 Dokumentation
-### 6.5 Berichterstattung
-### 6.6 Zeitplanung der Qualitätsmanagementaktivitäten
-### 6.7 Rollen und Verantwortlichkeiten
+### 6.i Einführung inklusive Zweck, Ziele und Umfang
+### 6.ii Qualitätsmanagementverfahren
+#### 6.ii.a Qualitätsplanung
+#### 6.11.b Qualitätskontrolle
+#### 6.11.c Qualitätssicherung
+### 6.iii Tools und Techniken
+### 6.iv Dokumentation
+### 6.v Berichterstattung
+### 6.vi Zeitplanung der Qualitätsmanagementaktivitäten
+### 6.vii Rollen und Verantwortlichkeiten
 
 ---
 
 ## 7. Konfigurationsmanagementstrategie
 
-### 7.1 Einführung
-### 7.2 Verfahren für das Konfigurationsmanagement
-### 7.3 Prozesse zur Steuerung der offenen Punkte
-### 7.4 Techniken und Methoden
-### 7.5 Dokumentation
-### 7.6 Berichterstattung
-### 7.7 Zeitplanung
-### 7.8 Rollen und Verantwortlichkeiten
-### 7.9 Bewertungsskala für Priorität
-### 7.10 Bewertungsskala für den Schweregrad
+### 7.i Einführung
+### 7.ii Verfahren für das Konfigurationsmanagement
+### 7.iii Prozesse zur Steuerung der offenen Punkte
+### 7.iv Techniken und Methoden
+### 7.v Dokumentation
+### 7.vi Berichterstattung
+### 7.vii Zeitplanung
+### 7.viii Rollen und Verantwortlichkeiten
+### 7.ix Bewertungsskala für Priorität
+### 7.x Bewertungsskala für den Schweregrad
 
 ---
 
 ## 8. Risiko-Managementstrategie
 
-### 8.1 Einführung
-### 8.2 Risiko-Managementverfahren
-### 8.3 Tools und Techniken
-### 8.4 Dokumentation
-### 8.5 Berichterstattung
-### 8.6 Zeitplanung der Risiko-Managementaktivitäten
-### 8.7 Rollen und Verantwortlichkeiten
-### 8.8 Bewertungsskalen für Wahrscheinlichkeit und Auswirkungen
-### 8.9 Zeitliche Eintrittsnähe
-### 8.10 Risikokategorien
-### 8.11 Kategorien der Risikobehandlung
-### 8.12 Frühwarnindikatoren
-### 8.13 Risikotoleranzen
-### 8.14 Risikobudget und Verwendungsrichtlinien
+### 8.i Einführung
+### 8.ii Risiko-Managementverfahren
+### 8.iii Tools und Techniken
+### 8.iv Dokumentation
+### 8.v Berichterstattung
+### 8.vi Zeitplanung der Risiko-Managementaktivitäten
+### 8.vii Rollen und Verantwortlichkeiten
+### 8.viii Bewertungsskalen für Wahrscheinlichkeit und Auswirkungen
+### 8.ix Zeitliche Eintrittsnähe
+### 8.x Risikokategorien
+### 8.xi Kategorien der Risikobehandlung
+### 8.xii Frühwarnindikatoren
+### 8.xiii Risikotoleranzen
+### 8.xiv Risikobudget und Verwendungsrichtlinien
 
 ---
 
 ## 9. Kommunikationsmanagementstrategie
 
-### 9.1 Einführung
-### 9.2 Kommunikationsverfahren
-### 9.3 Techniken und Methoden
-### 9.4 Regeln der Dokumentation
-### 9.5 Regeln der Berichterstattung
-### 9.6 Zeitplanung
-### 9.7 Rollen und Verantwortlichkeiten
-### 9.8 Stakeholderanalyse
-### 9.9 Informationsbedarf aller beteiligten Parteien
+### 9.i Einführung
+### 9.ii Kommunikationsverfahren
+### 9.iii Techniken und Methoden
+### 9.iv Regeln der Dokumentation
+### 9.v Regeln der Berichterstattung
+### 9.vi Zeitplanung
+### 9.vii Rollen und Verantwortlichkeiten
+### 9.viii Stakeholderanalyse
+### 9.ix Informationsbedarf aller beteiligten Parteien
 
 ---
 
 ## 10. Projektplan
 
-### 10.1 Planungsbeschreibung
-### 10.2 Planungsvoraussetzungen
-### 10.3 Externe Abhängigkeiten
-### 10.4 Planungsannahmen
-### 10.5 Einbezogene Erfahrungen
-### 10.6 Überwachung und Steuerung
-### 10.7 Budgetplanung
-### 10.8 Toleranzen in Umfang, Zeit und Kosten
-### 10.9 Produktbeschreibung inklusive Qualitätstoleranzen
-### 10.10 Zeitplanung
+### 10.i Planungsbeschreibung
+### 10.ii Planungsvoraussetzungen
+### 10.iii Externe Abhängigkeiten
+### 10.iv Planungsannahmen
+### 10.v Einbezogene Erfahrungen
+### 10.vi Überwachung und Steuerung
+### 10.vii Budgetplanung
+### 10.viii Toleranzen in Umfang, Zeit und Kosten
+### 10.ix Produktbeschreibung inklusive Qualitätstoleranzen
+### 10.x Zeitplanung
 
 ---
 
@@ -260,8 +260,8 @@ Beschreibung der Kontrollmöglichkeiten zwischen Lenkungsausschuss, Projektmanag
 
 ## 12. Anhang
 
-### A.1 Register offener Punkte (Issue Register)
-### A.2 Konfigurationsdatensatz (Configuration Item Record)
-### A.3 Produktstatusauskunft (Product Status Account)
-### A.4 Qualitätsregister
-### A.5 Risikoregister
+### 12.i Register offener Punkte (Issue Register)
+### 12.ii Konfigurationsdatensatz (Configuration Item Record)
+### 12.iii Produktstatusauskunft (Product Status Account)
+### 12.iv Qualitätsregister
+### 12.v Risikoregister
