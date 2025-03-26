@@ -48,7 +48,7 @@ Ron Seifried
 ## Inhalt
 
 1. [Projektdefinition](#projektdefinition)  
-   1. [Hintergrund des Projektes](#Hintergrund-des-Projektes)
+   1. [Hintergrund des Projektes](#1.i Hintergrund des Projektes)
    2. [Gewünschte Ziele und Ergebnisse](#Gewünschte Ziele und Ergebnisse)
    3. [Projektumfang und Ausschlüsse](#Projektumfang und Ausschlüsse)
    4. [Einschränkungen, Randbedingungen und Ausnahmen](#Einschränkungen, Randbedingungen und Ausnahmen)
@@ -137,12 +137,12 @@ Ron Seifried
 
 ## 1. Projektdefinition
 
-### 1.1 Hintergrund des Projektes
-### 1.2 Gewünschte Ziele und Ergebnisse
-### 1.3 Projektumfang und Ausschlüsse
-### 1.4 Einschränkungen, Randbedingungen und Ausnahmen
-### 1.5 Benutzer und alle anderen bekannten Interessengruppen
-### 1.6 Schnittstellen
+### 1.i Hintergrund des Projektes
+### 1.ii Gewünschte Ziele und Ergebnisse
+### 1.iii Projektumfang und Ausschlüsse
+### 1.iv Einschränkungen, Randbedingungen und Ausnahmen
+### 1.v Benutzer und alle anderen bekannten Interessengruppen
+### 1.vi Schnittstellen
 
 ---
 
