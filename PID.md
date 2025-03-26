@@ -109,7 +109,7 @@ Ron Seifried
    6. [Schnittstellen](#schnittstellen)
 2. [Projektlösungsansatz](#projektloesungsansatz)  
 3. [Business Case](#business-case)  
-   1. [Managementzusammenfassung](##3i Managementzusammenfassung)
+   1. [Managementzusammenfassung](##3i-Managementzusammenfassung)
    2. [Gründe](#gruende)
    3. [Optionen](#optionen)
    4. [Erwarteter Nutzen und Nutzentoleranz](#erwarteter-nutzen-und-nutzentoleranz)
