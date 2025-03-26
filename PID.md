@@ -130,7 +130,7 @@ Ron Seifried
     1. [Register offener Punkte (Issue Register)](#Register-offener-Punkte-Issue-Register)
     2. [Konfigurationsdatensatz (Configuration Item Record)](#Konfigurationsdatensatz-Configuration-Item-Record)
     3. [Produktstatusauskunft (Product Status Account)](#Produktstatusauskunft-Product-Status-Account)
-    4[Qualitätsregister](#Qualitätsregister)
+    4. [Qualitätsregister](#Qualitätsregister)
     5. [Risikoregister](#Risikoregister)
 
 ---
