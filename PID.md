@@ -187,8 +187,13 @@ Rollenbeschreibung für Teammitglieder und Ressourcen.
 ### 6.i Einführung inklusive Zweck, Ziele und Umfang
 ### 6.ii Qualitätsmanagementverfahren
 #### 6.ii.a Qualitätsplanung
+
 #### 6.11.b Qualitätskontrolle
+
 #### 6.11.c Qualitätssicherung
+
+fdgsdfsgdfgdf
+
 ### 6.iii Tools und Techniken
 ### 6.iv Dokumentation
 ### 6.v Berichterstattung
